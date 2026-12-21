@@ -26,7 +26,7 @@ jobs:
         run: make build
 
       - name: Start LDAP container for tests
-        uses: hoverkraft-tech/compose-action@b659c744ee9bed25aea2307c017ad849bd104433 # v3.2.0
+        uses: hoverkraft-tech/compose-action@cdaf49f2d715a87c3387e86cb35c772b14f0efe0 # v3.2.1
         with:
           compose-file: "./test/compose.yaml"
 
